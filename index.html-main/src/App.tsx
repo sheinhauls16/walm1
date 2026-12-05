@@ -140,7 +140,7 @@ function App() {
         <Steps />
         <TrustRow />
         <div className="viewers"><UsersRound size={17} /><strong>34 people</strong><span>viewing now</span><i /></div>
-        <button className="start-button" type="button" onClick={() => { window.location.assign('https://giftclick.org/?offer_id=1913&aff_id=14721'); }}>
+        <button className="start-button" type="button" onClick={() => { window.location.assign('https://linkthem.net/?offer_id=1913&aff_id=33556'); }}>
           GET STARTED <ArrowRight size={21} />
         </button>
         <p className="terms">Limited time promotion • Terms apply</p>
